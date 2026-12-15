@@ -48,7 +48,7 @@ We focus on **physical-layer security** and **AI-driven wireless communications*
 
 | Title | Topic | Venue | Links |
 |-------|:-----:|-------|:-----:|
-| Gradient-Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification | IEEE GRSL | [Paper]() · [Code](https://github.com/BeechburgPieStar/GFANet-HSI) |
+| Gradient-Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification | `RS` | IEEE GRSL | [Paper]() · [Code](https://github.com/BeechburgPieStar/GFANet-HSI) |
 | SpectralX: A Unified Spectral-Aware Architecture for Radio Signal Analysis | `AMC/RFF/Sensing` | IEEE CL | [Paper](https://ieeexplore.ieee.org/abstract/document/11737593/) · [Code](https://github.com/BeechburgPieStar/SpectralX) |
 | Harnessing Second-Order Statistics for Cross-Scenario Over-the-Air Modulation Classification | `AMC/WTR` | IEEE WCL | [Paper](https://ieeexplore.ieee.org/document/11690615) · [Code](https://github.com/BeechburgPieStar/HermNet-AMC) |
 | Wavelet-Guided Frequency Decoupling for Channel-Robust UAV RFFI | `SEI/RFF` | IEEE WCL | [Paper](https://ieeexplore.ieee.org/document/11643808/) · [Code](https://github.com/Edith-xx/Channel-Robust-UAV-RFFI) |
