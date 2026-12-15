@@ -139,6 +139,7 @@ We focus on **physical-layer security** and **AI-driven wireless communications*
 
 | Year | Title | Venue | Links |
 |:----:|-------|-------|:-----:|
+| 2026 | Gradient-Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification | IEEE GRSL | [Paper]() · [Code](https://github.com/BeechburgPieStar/GFANet-HSI) |
 | 2025 | Uncertainty-Aware Dynamic Fusion Network with Criss-Cross Attention for Multimodal Remote Sensing Land Cover Classification | Information Fusion | [Paper](https://www.sciencedirect.com/science/article/abs/pii/S1566253525003227) · [Code](https://github.com/BeechburgPieStar/UDFNet) |
 | 2025 | Robust Multimodal Road Extraction via Dual-Layer Evidential Fusion Networks for Remote Sensing | IEEE TGRS | [Paper](https://ieeexplore.ieee.org/document/11077420) · [Code](https://github.com/BeechburgPieStar/DEFNet) |
 
